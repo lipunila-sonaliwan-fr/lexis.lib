@@ -1,0 +1,92 @@
+[
+  {
+    "nom": "lexis.lib.weblexis",
+    "url": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.weblexis",
+    "méthode": "git",
+    "mot-clefs": [
+      "beautifulsoup",
+      "exemples",
+      "graphique",
+      "lexis+",
+      "linOS",
+      "lxb",
+      "macOS",
+      "web",
+      "requests",
+      "sciences",
+      "spider",
+      "winOS"
+    ],
+    "description": "Galerie WebLexis - 65 exemples Requests et BeautifulSoup en Lexis+",
+    "licence": "CC BY-NC-SA 4.0",
+    "web": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.weblexis"
+  },
+  {
+    "nom": "lexis.lib.pandaslexis",
+    "url": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.pandaslexis",
+    "méthode": "git",
+    "mot-clefs": [
+      "exemples",
+      "graphique",
+      "lexis+",
+      "linOS",
+      "lxb",
+      "macOS",
+      "mathèmathiques",
+      "pandas",
+      "sciences",
+      "winOS"
+    ],
+    "description": "Galerie PandasLexis - 61 exemples de la bibliothèque pandaslexis",
+    "licence": "CC BY-NC-SA 4.0",
+    "web": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.pandaslexis"
+  },
+  {
+    "nom": "lexis.lib.matplotlexis",
+    "url": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.matplotlexis",
+    "méthode": "git",
+    "mot-clefs": [
+      "exemples",
+      "graphique",
+      "lexis+",
+      "linOS",
+      "lxb",
+      "macOS",
+      "mathèmathiques",
+      "matplot",
+      "sciences",
+      "winOS"
+    ],
+    "description": "Galerie MatplotLexis - 56 exemples de la bibliothèque matplotlexis",
+    "licence": "CC BY-NC-SA 4.0",
+    "web": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.matplotlexis"
+  },
+  {
+    "nom": "lexis.lib.remedelexis",
+    "url": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.remedelexis",
+    "méthode": "git",
+    "mot-clefs": [
+      "bibliothèque",
+      "console",
+      "dictionnaire",
+      "diconsole",
+      "dicortho",
+      "exemples",
+      "français",
+      "graphique",
+      "ispell",
+      "json",
+      "lexis+",
+      "linguistique",
+      "linOS",
+      "lxb",
+      "macOS",
+      "remède1.4",
+      "sciences",
+      "winOS"
+    ],
+    "description": "remede : dictionnaire français et correcteur orthographique pour Lexis+",
+    "licence": "CC BY-NC-SA 4.0",
+    "web": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.remedelexis"
+  }
+]
