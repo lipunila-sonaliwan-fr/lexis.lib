@@ -1,5 +1,32 @@
 [
   {
+    "nom": "lexis.lib.prologlexis",
+    "url": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.prologlexis",
+    "méthode": "git",
+    "mot-clefs": [
+      "backtracking",
+      "déduction",
+      "exemples",
+      "fait",
+      "graphique",
+      "lexis+",
+      "linOS",
+      "logique",
+      "lxb",
+      "macOS",
+      "prédicat",
+      "prolog",
+      "règle",
+      "requête",
+      "sciences",
+      "unification",
+      "winOS"
+    ],
+    "description": "prolog : un interpréteur Prolog pour Lexis+",
+    "licence": "CC BY-NC-SA 4.0",
+    "web": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.prologlexis"
+  },
+  {
     "nom": "lexis.lib.weblexis",
     "url": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.weblexis",
     "méthode": "git",
