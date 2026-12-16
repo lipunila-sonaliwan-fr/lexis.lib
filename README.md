@@ -77,6 +77,10 @@ Par exemple :
 ...
 ```
 
+# Gestionnaire de paquets en console (pour Lexis+)
+
+- [lexipaq](https://github.com/lipunila-sonaliwan-fr/lexis.lexipaq/tree/main)
+
 # Licence
 
 - [CC BY-NC-SA 4.0](LICENCE.md)
