@@ -1,5 +1,34 @@
 [
   {
+    "nom": "lexis.lib.z3lexis",
+    "url": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.z3lexis",
+    "méthode": "git",
+    "mot-clefs": [
+      "contraintes",
+      "décidabilité",
+      "exemples",
+      "graphique",
+      "inférence",
+      "lexis+",
+      "linOS",
+      "logique",
+      "lxb",
+      "macOS",
+      "optimisation",
+      "preuve automatique",
+      "satisfiabilité",
+      "sciences",
+      "SMT",
+      "théorème",
+      "vérification formelle",
+      "winOS",
+      "z3"
+    ],
+    "description": "z3 : le solveur Z3 pour Lexis+",
+    "licence": "CC BY-NC-SA 4.0",
+    "web": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.z3lexis"
+  },
+  {
     "nom": "lexis.lib.prologlexis",
     "url": "https://github.com/lipunila-sonaliwan-fr/lexis.lib.prologlexis",
     "méthode": "git",
